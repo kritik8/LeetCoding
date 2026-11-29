@@ -605,6 +605,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/kritik8/LeetCoding/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0997-find-the-town-judge](https://github.com/kritik8/LeetCoding/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/kritik8/LeetCoding/tree/master/1791-find-center-of-star-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/kritik8/LeetCoding/tree/master/2076-process-restricted-friend-requests) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -628,6 +629,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [1020-number-of-enclaves](https://github.com/kritik8/LeetCoding/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/kritik8/LeetCoding/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/kritik8/LeetCoding/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/kritik8/LeetCoding/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kritik8/LeetCoding/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Design
 |  |
