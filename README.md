@@ -60,6 +60,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/kritik8/LeetCoding/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [2938-separate-black-and-white-balls](https://github.com/kritik8/LeetCoding/tree/master/2938-separate-black-and-white-balls) |
 | [3008-find-beautiful-indices-in-the-given-array-ii](https://github.com/kritik8/LeetCoding/tree/master/3008-find-beautiful-indices-in-the-given-array-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kritik8/LeetCoding/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -127,6 +128,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [3498-reverse-degree-of-a-string](https://github.com/kritik8/LeetCoding/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/kritik8/LeetCoding/tree/master/3838-weighted-word-mapping) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/kritik8/LeetCoding/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kritik8/LeetCoding/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
