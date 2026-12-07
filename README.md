@@ -106,6 +106,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [1927-sum-game](https://github.com/kritik8/LeetCoding/tree/master/1927-sum-game) |
 | [1980-find-unique-binary-string](https://github.com/kritik8/LeetCoding/tree/master/1980-find-unique-binary-string) |
 | [2000-reverse-prefix-of-word](https://github.com/kritik8/LeetCoding/tree/master/2000-reverse-prefix-of-word) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kritik8/LeetCoding/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2109-adding-spaces-to-a-string](https://github.com/kritik8/LeetCoding/tree/master/2109-adding-spaces-to-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kritik8/LeetCoding/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/kritik8/LeetCoding/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -447,6 +448,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [0918-maximum-sum-circular-subarray](https://github.com/kritik8/LeetCoding/tree/master/0918-maximum-sum-circular-subarray) |
 | [1137-n-th-tribonacci-number](https://github.com/kritik8/LeetCoding/tree/master/1137-n-th-tribonacci-number) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/kritik8/LeetCoding/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kritik8/LeetCoding/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/kritik8/LeetCoding/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
 | [3524-find-x-value-of-array-i](https://github.com/kritik8/LeetCoding/tree/master/3524-find-x-value-of-array-i) |
 | [3693-climbing-stairs-ii](https://github.com/kritik8/LeetCoding/tree/master/3693-climbing-stairs-ii) |
@@ -533,6 +535,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [1927-sum-game](https://github.com/kritik8/LeetCoding/tree/master/1927-sum-game) |
 | [2007-find-original-array-from-doubled-array](https://github.com/kritik8/LeetCoding/tree/master/2007-find-original-array-from-doubled-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/kritik8/LeetCoding/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kritik8/LeetCoding/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/kritik8/LeetCoding/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/kritik8/LeetCoding/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kritik8/LeetCoding/tree/master/2567-minimum-score-by-changing-two-elements) |
