@@ -101,6 +101,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [1624-largest-substring-between-two-equal-characters](https://github.com/kritik8/LeetCoding/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/kritik8/LeetCoding/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1813-sentence-similarity-iii](https://github.com/kritik8/LeetCoding/tree/master/1813-sentence-similarity-iii) |
+| [1844-replace-all-digits-with-characters](https://github.com/kritik8/LeetCoding/tree/master/1844-replace-all-digits-with-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/kritik8/LeetCoding/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1903-largest-odd-number-in-string](https://github.com/kritik8/LeetCoding/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/kritik8/LeetCoding/tree/master/1927-sum-game) |
