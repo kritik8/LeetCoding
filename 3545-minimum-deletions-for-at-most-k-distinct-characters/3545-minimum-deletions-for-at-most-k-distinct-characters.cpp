@@ -1,11 +1,11 @@
 class Solution {
 public:
     int minDeletion(string s, int k) {
-        vector<int> cnt(26);
-        for (char c : s) {
-            ++cnt[c - 'a'];
+        vector<int> vec(26);
+        for (char ch :s) {
+            vec[ch - 'a']++;
         }
-        sort(cnt.begin(), cnt.end());
-        return accumulate(cnt.begin(), cnt.end() - k, 0);
+        sort(vec.begin(),vec.end());
+        return accumulate(vec.begin(), vec.end() - k, 0);
     }
 };
