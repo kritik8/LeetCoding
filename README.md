@@ -109,6 +109,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kritik8/LeetCoding/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1980-find-unique-binary-string](https://github.com/kritik8/LeetCoding/tree/master/1980-find-unique-binary-string) |
 | [2000-reverse-prefix-of-word](https://github.com/kritik8/LeetCoding/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kritik8/LeetCoding/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kritik8/LeetCoding/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2109-adding-spaces-to-a-string](https://github.com/kritik8/LeetCoding/tree/master/2109-adding-spaces-to-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kritik8/LeetCoding/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -285,6 +286,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [1992-find-all-groups-of-farmland](https://github.com/kritik8/LeetCoding/tree/master/1992-find-all-groups-of-farmland) |
 | [2007-find-original-array-from-doubled-array](https://github.com/kritik8/LeetCoding/tree/master/2007-find-original-array-from-doubled-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/kritik8/LeetCoding/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kritik8/LeetCoding/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/kritik8/LeetCoding/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kritik8/LeetCoding/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/kritik8/LeetCoding/tree/master/2104-sum-of-subarray-ranges) |
@@ -362,6 +364,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/kritik8/LeetCoding/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1980-find-unique-binary-string](https://github.com/kritik8/LeetCoding/tree/master/1980-find-unique-binary-string) |
 | [2007-find-original-array-from-doubled-array](https://github.com/kritik8/LeetCoding/tree/master/2007-find-original-array-from-doubled-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kritik8/LeetCoding/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/kritik8/LeetCoding/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2540-minimum-common-value](https://github.com/kritik8/LeetCoding/tree/master/2540-minimum-common-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/kritik8/LeetCoding/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -532,6 +535,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/kritik8/LeetCoding/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1267-count-servers-that-communicate](https://github.com/kritik8/LeetCoding/tree/master/1267-count-servers-that-communicate) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/kritik8/LeetCoding/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kritik8/LeetCoding/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/kritik8/LeetCoding/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/kritik8/LeetCoding/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kritik8/LeetCoding/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
