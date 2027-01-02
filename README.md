@@ -101,6 +101,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/kritik8/LeetCoding/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/kritik8/LeetCoding/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/kritik8/LeetCoding/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kritik8/LeetCoding/tree/master/1796-second-largest-digit-in-a-string) |
 | [1813-sentence-similarity-iii](https://github.com/kritik8/LeetCoding/tree/master/1813-sentence-similarity-iii) |
 | [1844-replace-all-digits-with-characters](https://github.com/kritik8/LeetCoding/tree/master/1844-replace-all-digits-with-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/kritik8/LeetCoding/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
@@ -361,6 +362,7 @@ This repository contains my solutions to **LeetCode problems** as I practice and
 | [1496-path-crossing](https://github.com/kritik8/LeetCoding/tree/master/1496-path-crossing) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/kritik8/LeetCoding/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kritik8/LeetCoding/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kritik8/LeetCoding/tree/master/1796-second-largest-digit-in-a-string) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/kritik8/LeetCoding/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1980-find-unique-binary-string](https://github.com/kritik8/LeetCoding/tree/master/1980-find-unique-binary-string) |
 | [2007-find-original-array-from-doubled-array](https://github.com/kritik8/LeetCoding/tree/master/2007-find-original-array-from-doubled-array) |
